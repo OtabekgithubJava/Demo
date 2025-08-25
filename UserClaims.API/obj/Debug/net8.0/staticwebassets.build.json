@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "nPGvqO7lWdxNqF+jFSUb7C2uS0wxs20QffNiZNtNliQ=",
+  "Source": "UserClaims.API",
+  "BasePath": "_content/UserClaims.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "UserClaims.API/wwwroot",
+      "Source": "UserClaims.API",
+      "ContentRoot": "/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.API/wwwroot/",
+      "BasePath": "_content/UserClaims.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}

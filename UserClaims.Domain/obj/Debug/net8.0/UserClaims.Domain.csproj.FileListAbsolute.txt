@@ -1,0 +1,13 @@
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/bin/Debug/net8.0/UserClaims.Domain.deps.json
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/bin/Debug/net8.0/UserClaims.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/bin/Debug/net8.0/UserClaims.Domain.pdb
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/UserClaims.Domain.csproj.AssemblyReference.cache
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/UserClaims.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/UserClaims.Domain.AssemblyInfoInputs.cache
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/UserClaims.Domain.AssemblyInfo.cs
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/UserClaims.Domain.csproj.CoreCompileInputs.cache
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/UserClaims.Domain.sourcelink.json
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/UserClaims.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/refint/UserClaims.Domain.dll
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/UserClaims.Domain.pdb
+/Users/otabek_coding/Desktop/EYUF/UserClaims/UserClaims.Domain/obj/Debug/net8.0/ref/UserClaims.Domain.dll
